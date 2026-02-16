@@ -1,0 +1,129 @@
+.admin-orders-container {
+    padding: 40px 10%;
+    background-color: #fff9f0;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.admin-orders-title {
+    text-align: center;
+    color: #5a189a;
+    /* Deep purple */
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.admin-controls {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.search-input {
+    width: 300px;
+    padding: 10px 15px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    outline: none;
+}
+
+.sort-select {
+    padding: 10px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background-color: white;
+}
+
+.admin-orders-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.admin-order-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border-left: 8px solid #5a189a;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.order-details h3 {
+    font-size: 18px;
+    color: #1a202c;
+    margin-bottom: 12px;
+}
+
+.order-details p {
+    margin: 6px 0;
+    font-size: 14px;
+    color: #4a5568;
+}
+
+.admin-order-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 20px;
+}
+
+.status-update {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.status-update select {
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: 1px solid #cbd5e0;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-view-items {
+    background-color: #3182ce;
+    /* Blue */
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-view-profile {
+    background-color: #38a169;
+    /* Green */
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.pagination-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 40px;
+}
+
+.pagination-footer button {
+    background: #cbd5e0;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    color: #4a5568;
+}

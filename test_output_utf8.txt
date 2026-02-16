@@ -1,0 +1,773 @@
+﻿
+> pawmart-react@0.1.0 test
+> react-scripts test --watchAll=false
+
+  console.warn
+    ΓÜá∩╕Å React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+
+    [0m [90m 27 |[39m     describe([32m"AdminNav Component"[39m[33m,[39m () [33m=>[39m {
+     [90m 28 |[39m         [36mconst[39m renderAdminNavComponent [33m=[39m (props [33m=[39m {}) [33m=>[39m {
+    [31m[1m>[22m[39m[90m 29 |[39m             [36mreturn[39m render(
+     [90m    |[39m                          [31m[1m^[22m[39m
+     [90m 30 |[39m                 [33m<[39m[33mProvider[39m store[33m=[39m{store}[33m>[39m
+     [90m 31 |[39m                     [33m<[39m[33mQueryClientProvider[39m client[33m=[39m{queryClient}[33m>[39m
+     [90m 32 |[39m                         [33m<[39m[33mRouter[39m[33m>[39m[0m
+
+      at warnOnce (node_modules/react-router/lib/deprecations.ts:9:13)
+      at logDeprecation (node_modules/react-router/lib/deprecations.ts:14:3)
+      at Object.logV6DeprecationWarnings [as UNSAFE_logV6DeprecationWarnings] (node_modules/react-router/lib/deprecations.ts:26:5)
+      at node_modules/react-router-dom/index.tsx:816:25
+      at commitHookEffectListMount (node_modules/react-dom/cjs/react-dom.development.js:23189:26)
+      at commitPassiveMountOnFiber (node_modules/react-dom/cjs/react-dom.development.js:24970:11)
+      at commitPassiveMountEffects_complete (node_modules/react-dom/cjs/react-dom.development.js:24930:9)
+      at commitPassiveMountEffects_begin (node_modules/react-dom/cjs/react-dom.development.js:24917:7)
+      at commitPassiveMountEffects (node_modules/react-dom/cjs/react-dom.development.js:24905:3)
+      at flushPassiveEffectsImpl (node_modules/react-dom/cjs/react-dom.development.js:27078:3)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom.development.js:27023:14)
+      at node_modules/react-dom/cjs/react-dom.development.js:26808:9
+      at flushActQueue (node_modules/react/cjs/react.development.js:2667:24)
+      at act (node_modules/react/cjs/react.development.js:2582:11)
+      at node_modules/@testing-library/react/dist/act-compat.js:47:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:180:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:271:10)
+      at renderAdminNavComponent (src/tests/App.test.js:29:26)
+      at Object.<anonymous> (src/tests/App.test.js:51:13)
+      at TestScheduler.scheduleTests (node_modules/@jest/core/build/TestScheduler.js:333:13)
+      at runJest (node_modules/@jest/core/build/runJest.js:404:19)
+      at _run10000 (node_modules/@jest/core/build/cli/index.js:320:7)
+      at runCLI (node_modules/@jest/core/build/cli/index.js:173:3)
+
+  console.warn
+    ΓÜá∩╕Å React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+    [0m [90m 27 |[39m     describe([32m"AdminNav Component"[39m[33m,[39m () [33m=>[39m {
+     [90m 28 |[39m         [36mconst[39m renderAdminNavComponent [33m=[39m (props [33m=[39m {}) [33m=>[39m {
+    [31m[1m>[22m[39m[90m 29 |[39m             [36mreturn[39m render(
+     [90m    |[39m                          [31m[1m^[22m[39m
+     [90m 30 |[39m                 [33m<[39m[33mProvider[39m store[33m=[39m{store}[33m>[39m
+     [90m 31 |[39m                     [33m<[39m[33mQueryClientProvider[39m client[33m=[39m{queryClient}[33m>[39m
+     [90m 32 |[39m                         [33m<[39m[33mRouter[39m[33m>[39m[0m
+
+      at warnOnce (node_modules/react-router/lib/deprecations.ts:9:13)
+      at logDeprecation (node_modules/react-router/lib/deprecations.ts:14:3)
+      at Object.logV6DeprecationWarnings [as UNSAFE_logV6DeprecationWarnings] (node_modules/react-router/lib/deprecations.ts:37:5)
+      at node_modules/react-router-dom/index.tsx:816:25
+      at commitHookEffectListMount (node_modules/react-dom/cjs/react-dom.development.js:23189:26)
+      at commitPassiveMountOnFiber (node_modules/react-dom/cjs/react-dom.development.js:24970:11)
+      at commitPassiveMountEffects_complete (node_modules/react-dom/cjs/react-dom.development.js:24930:9)
+      at commitPassiveMountEffects_begin (node_modules/react-dom/cjs/react-dom.development.js:24917:7)
+      at commitPassiveMountEffects (node_modules/react-dom/cjs/react-dom.development.js:24905:3)
+      at flushPassiveEffectsImpl (node_modules/react-dom/cjs/react-dom.development.js:27078:3)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom.development.js:27023:14)
+      at node_modules/react-dom/cjs/react-dom.development.js:26808:9
+      at flushActQueue (node_modules/react/cjs/react.development.js:2667:24)
+      at act (node_modules/react/cjs/react.development.js:2582:11)
+      at node_modules/@testing-library/react/dist/act-compat.js:47:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:180:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:271:10)
+      at renderAdminNavComponent (src/tests/App.test.js:29:26)
+      at Object.<anonymous> (src/tests/App.test.js:51:13)
+      at TestScheduler.scheduleTests (node_modules/@jest/core/build/TestScheduler.js:333:13)
+      at runJest (node_modules/@jest/core/build/runJest.js:404:19)
+      at _run10000 (node_modules/@jest/core/build/cli/index.js:320:7)
+      at runCLI (node_modules/@jest/core/build/cli/index.js:173:3)
+
+node.exe : FAIL 
+src/tests/App.test.js
+At line:1 char:1
++ & "C:\Program Files\
+nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo 
+...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (FAIL src/t   
+ ests/App.test.js:    
+String) [], Remot    
+eException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+  Week7 Day5
+    AdminNav Component
+      ΓêÜ week7_day5_a
+dminnav_component_rend
+ers_with_home_link 
+(61 ms)
+      ΓêÜ week7_day5_a
+dminnav_component_rend
+ers_with_dashboard_pet
+s_orders_and_reviews_l
+ink (4 ms)
+    UserNav Component
+      ΓêÜ week7_day5_u
+sernav_component_rende
+rs_with_home_link (4 
+ms)
+      ΓêÜ week7_day5_u
+sernav_component_rende
+rs_with_pets_and_revie
+w_dropdown (4 ms)
+      ΓêÜ week7_day5_u
+sernav_component_rende
+rs_with_logout_button 
+(3 ms)
+    HomePage Component
+      ΓêÜ week7_day5_h
+omepage_component_rend
+ers_with_contact_us_he
+ading (3 ms)
+      ΓêÜ week7_day5_h
+omepage_component_rend
+ers_heading (2 ms)
+  Week7 Day6
+    Login Component
+      ΓêÜ week7_day6_l
+ogin_component_renders
+_with_brand_heading 
+(5 ms)
+      ΓêÜ week7_day6_l
+ogin_component_renders
+_with_login_heading 
+(3 ms)
+      ΓêÜ week7_day6_l
+ogin_component_renders
+_with_email_placeholde
+r (3 ms)
+      ΓêÜ week7_day6_l
+ogin_component_renders
+_with_password_placeho
+lder (3 ms)
+      ΓêÜ week7_day6_l
+ogin_component_renders
+_with_forgot_password_
+link (3 ms)
+      ΓêÜ week7_day6_l
+ogin_component_renders
+_with_signup_link (2 
+ms)
+      ΓêÜ week7_day6_l
+ogin_component_shows_v
+alidation_errors_when_
+submit_empty (27 ms)
+    PetForm Component
+      ΓêÜ week7_day6_p
+etform_component_rende
+rs_with_heading_add_ne
+w_pet (5 ms)
+      ΓêÜ week7_day6_p
+etform_component_shows
+_validation_errors_whe
+n_submit_empty (9 ms)
+  Week8 Day1
+    Error Page 
+Component
+      ΓêÜ week8_day1_e
+rrorpage_component_ren
+ders_with_heading (1 
+ms)
+      ΓêÜ week8_day1_e
+rrorpage_component_ren
+ders_with_content (1 
+ms)
+  Week8 Day2
+    renderAdminViewPet
+sComponent 
+      ΓêÜ week8_day2_a
+dminviewpets_component
+_renders_with_heading_
+manage_pets (19 ms)
+      ΓêÜ week8_day2_a
+dminviewpets_component
+_renders_search_input 
+(3 ms)
+  Week8 Day3
+    UserReview 
+Component
+      ├ù week8_day3_us
+erreview_component_ren
+ders_heading_share_you
+r_thoughts (3 ms)
+      ├ù week8_day3_us
+erreview_component_ren
+ders_textarea (1 ms)
+      ├ù week8_day3_us
+erreview_component_ren
+ders_submit_button (4 
+ms)
+    UserMyReview 
+Component
+      ΓêÜ week8_day3_u
+sermyreview_component_
+renders_heading (3 ms)
+  Week8 Day4
+    UserViewOrders
+      ΓêÜ week8_day4_u
+servieworders_componen
+t_renders_heading (2 
+ms)
+  Week8 Day5
+    OrderPlaced
+      ΓêÜ week8_day5_o
+rdersplaced_component_
+renders_heading (2 ms)
+      ├ù week8_day5_or
+dersplaced_component_r
+enders_search (2 ms)
+  Week8 Day6
+    Signup Component
+      ΓêÜ week8_Day6_s
+ignup_component_render
+s_heading (6 ms)
+    ForgotPassword 
+Component
+      ΓêÜ week8_Day6_f
+orgotpassword_componen
+t_renders_heading (4 
+ms)
+  Week9 Day1 ΓÇö 
+AdminViewReviews 
+Component
+    ΓêÜ week9_Day1_adm
+inviewreviews_componen
+t_renders_heading (6 
+ms)
+    ΓêÜ week9_Day1_adm
+inviewreviews_componen
+t_renders_search_input
+ (3 ms)
+
+  ΓùÅ Week8 Day3 ΓÇ║ 
+UserReview Component 
+ΓÇ║ week8_day3_userrev
+iew_component_renders_
+heading_share_your_tho
+ughts
+
+    TestingLibraryElem
+entError: Unable to 
+find an element with 
+the text: /Share Your 
+Thoughts/i. This 
+could be because the 
+text is broken up by 
+multiple elements. In 
+this case, you can 
+provide a function 
+for your text matcher 
+to make your matcher 
+more flexible.
+
+    Ignored nodes: 
+comments, script, 
+style
+    [36m<body>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[
+39m=[32m"loading"[39
+m
+        [36m>[39m
+          
+[0mLoading...[0m
+        
+[36m</div>[39m
+        [36m<div[39m
+          [33mclass[
+39m=[32m"Toastify"[3
+9m
+        [36m/>[39m
+      [36m</div>[39m
+    [36m</body>[39m
+
+    [0m [90m 338 
+|[39m         test([
+32m"week8_day3_userrev
+iew_component_renders_
+heading_share_your_tho
+ughts"[39m[33m,[39m
+ () [33m=>[39m {
+     [90m 339 |[39m 
+            renderAddR
+eviewComponent()[33m;
+[39m
+    [31m[1m>[22m[3
+9m[90m 340 |[39m    
+         
+[36mconst[39m 
+heading [33m=[39m sc
+reen[33m.[39mgetByTe
+xt([35m/Share Your Th
+oughts/i[39m)[33m;[
+39m
+     [90m     |[39m 
+                      
+             
+[31m[1m^[22m[39m
+     [90m 341 |[39m 
+            expect(hea
+ding)[33m.[39mtoBeIn
+TheDocument()[33m;[3
+9m
+     [90m 342 |[39m 
+        })[33m;[39m
+     [90m 343 
+|[39m[0m
+
+      at Object.getEle
+mentError (node_module
+s/@testing-library/rea
+ct/node_modules/@testi
+ng-library/dom/dist/co
+nfig.js:37:19)
+      at node_modules/
+@testing-library/react
+/node_modules/@testing
+-library/dom/dist/quer
+y-helpers.js:76:38
+      at node_modules/
+@testing-library/react
+/node_modules/@testing
+-library/dom/dist/quer
+y-helpers.js:52:17
+      at getByText (no
+de_modules/@testing-li
+brary/react/node_modul
+es/@testing-library/do
+m/dist/query-helpers.j
+s:95:19)
+      at 
+Object.<anonymous> (sr
+c/tests/App.test.js:34
+0:36)
+      at TestScheduler
+.scheduleTests (node_m
+odules/@jest/core/buil
+d/TestScheduler.js:333
+:13)
+      at runJest (node
+_modules/@jest/core/bu
+ild/runJest.js:404:19)
+      at _run10000 (no
+de_modules/@jest/core/
+build/cli/index.js:320
+:7)
+      at runCLI (node_
+modules/@jest/core/bui
+ld/cli/index.js:173:3)
+
+  ΓùÅ Week8 Day3 ΓÇ║ 
+UserReview Component 
+ΓÇ║ week8_day3_userrev
+iew_component_renders_
+textarea
+
+    TestingLibraryElem
+entError: Unable to 
+find an element with 
+the placeholder text 
+of: /Write your 
+review here/i
+
+    Ignored nodes: 
+comments, script, 
+style
+    [36m<body>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[
+39m=[32m"loading"[39
+m
+        [36m>[39m
+          
+[0mLoading...[0m
+        
+[36m</div>[39m
+        [36m<div[39m
+          [33mclass[
+39m=[32m"Toastify"[3
+9m
+        [36m/>[39m
+      [36m</div>[39m
+    [36m</body>[39m
+
+    [0m [90m 344 
+|[39m         test([
+32m"week8_day3_userrev
+iew_component_renders_
+textarea"[39m[33m,[
+39m () [33m=>[39m {
+     [90m 345 |[39m 
+            renderAddR
+eviewComponent()[33m;
+[39m
+    [31m[1m>[22m[3
+9m[90m 346 |[39m    
+         
+[36mconst[39m 
+textarea [33m=[39m s
+creen[33m.[39mgetByP
+laceholderText([35m/W
+rite your review here/
+i[39m)[33m;[39m
+     [90m     |[39m 
+                      
+              
+[31m[1m^[22m[39m
+     [90m 347 |[39m 
+            expect(tex
+tarea)[33m.[39mtoBeI
+nTheDocument()[33m;[
+39m
+     [90m 348 |[39m 
+        })[33m;[39m
+     [90m 349 
+|[39m[0m
+
+      at Object.getEle
+mentError (node_module
+s/@testing-library/rea
+ct/node_modules/@testi
+ng-library/dom/dist/co
+nfig.js:37:19)
+      at node_modules/
+@testing-library/react
+/node_modules/@testing
+-library/dom/dist/quer
+y-helpers.js:76:38
+      at node_modules/
+@testing-library/react
+/node_modules/@testing
+-library/dom/dist/quer
+y-helpers.js:52:17
+      at 
+getByPlaceholderText (
+node_modules/@testing-
+library/react/node_mod
+ules/@testing-library/
+dom/dist/query-helpers
+.js:95:19)
+      at 
+Object.<anonymous> (sr
+c/tests/App.test.js:34
+6:37)
+      at TestScheduler
+.scheduleTests (node_m
+odules/@jest/core/buil
+d/TestScheduler.js:333
+:13)
+      at runJest (node
+_modules/@jest/core/bu
+ild/runJest.js:404:19)
+      at _run10000 (no
+de_modules/@jest/core/
+build/cli/index.js:320
+:7)
+      at runCLI (node_
+modules/@jest/core/bui
+ld/cli/index.js:173:3)
+
+  ΓùÅ Week8 Day3 ΓÇ║ 
+UserReview Component 
+ΓÇ║ week8_day3_userrev
+iew_component_renders_
+submit_button
+
+    TestingLibraryElem
+entError: Unable to 
+find an accessible 
+element with the role 
+"button" and name 
+`/Submit Review/i`
+
+    There are no 
+accessible roles. But 
+there might be some 
+inaccessible roles. 
+If you wish to access 
+them, then set the 
+`hidden` option to 
+`true`. Learn more 
+about this here: https
+://testing-library.com
+/docs/dom-testing-libr
+ary/api-queries#byrole
+
+    Ignored nodes: 
+comments, script, 
+style
+    [36m<body>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[
+39m=[32m"loading"[39
+m
+        [36m>[39m
+          
+[0mLoading...[0m
+        
+[36m</div>[39m
+        [36m<div[39m
+          [33mclass[
+39m=[32m"Toastify"[3
+9m
+        [36m/>[39m
+      [36m</div>[39m
+    [36m</body>[39m
+
+    [0m [90m 350 
+|[39m         test([
+32m"week8_day3_userrev
+iew_component_renders_
+submit_button"[39m[3
+3m,[39m () 
+[33m=>[39m {
+     [90m 351 |[39m 
+            renderAddR
+eviewComponent()[33m;
+[39m
+    [31m[1m>[22m[3
+9m[90m 352 |[39m    
+         
+[36mconst[39m 
+button [33m=[39m scr
+een[33m.[39mgetByRol
+e([32m"button"[39m[
+33m,[39m { 
+name[33m:[39m 
+[35m/Submit 
+Review/i[39m 
+})[33m;[39m
+     [90m     |[39m 
+                      
+            
+[31m[1m^[22m[39m
+     [90m 353 |[39m 
+            expect(but
+ton)[33m.[39mtoBeInT
+heDocument()[33m;[39
+m
+     [90m 354 |[39m 
+        })[33m;[39m
+     [90m 355 |[39m 
+    })[33m;[39m[0m
+
+      at Object.getEle
+mentError (node_module
+s/@testing-library/rea
+ct/node_modules/@testi
+ng-library/dom/dist/co
+nfig.js:37:19)
+      at node_modules/
+@testing-library/react
+/node_modules/@testing
+-library/dom/dist/quer
+y-helpers.js:76:38
+      at node_modules/
+@testing-library/react
+/node_modules/@testing
+-library/dom/dist/quer
+y-helpers.js:52:17
+      at getByRole (no
+de_modules/@testing-li
+brary/react/node_modul
+es/@testing-library/do
+m/dist/query-helpers.j
+s:95:19)
+      at 
+Object.<anonymous> (sr
+c/tests/App.test.js:35
+2:35)
+      at TestScheduler
+.scheduleTests (node_m
+odules/@jest/core/buil
+d/TestScheduler.js:333
+:13)
+      at runJest (node
+_modules/@jest/core/bu
+ild/runJest.js:404:19)
+      at _run10000 (no
+de_modules/@jest/core/
+build/cli/index.js:320
+:7)
+      at runCLI (node_
+modules/@jest/core/bui
+ld/cli/index.js:173:3)
+
+  ΓùÅ Week8 Day5 ΓÇ║ 
+OrderPlaced ΓÇ║ week8_
+day5_ordersplaced_comp
+onent_renders_search
+
+    TestingLibraryElem
+entError: Unable to 
+find an element with 
+the placeholder text 
+of: /Search orders/i
+
+    Ignored nodes: 
+comments, script, 
+style
+    [36m<body>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[
+39m=[32m"admin-orders
+-container"[39m
+        [36m>[39m
+          
+[36m<h1[39m
+            [33mclass
+[39m=[32m"admin-orde
+rs-title"[39m
+          [36m>[39m
+            
+[0mOrders Placed[0m
+          
+[36m</h1>[39m
+          
+[36m<div[39m
+            [33mclass
+[39m=[32m"admin-cont
+rols"[39m
+          [36m>[39m
+            
+[36m<input[39m
+              [33mcla
+ss[39m=[32m"search-i
+nput"[39m
+              [33mpla
+ceholder[39m=[32m"Se
+arch by Order ID or 
+User..."[39m
+              [33mtyp
+e[39m=[32m"text"[39
+m
+              [33mval
+ue[39m=[32m""[39m
+            
+[36m/>[39m
+          
+[36m</div>[39m
+          
+[36m<div[39m
+            [33mclass
+[39m=[32m"admin-orde
+rs-list"[39m
+          [36m>[39m
+            
+[36m<p[39m
+              [33msty
+le[39m=[32m"text-ali
+gn: center; color: 
+rgb(113, 128, 
+150);"[39m
+            
+[36m>[39m
+              [0mNo 
+orders found.[0m
+            
+[36m</p>[39m
+          
+[36m</div>[39m
+        
+[36m</div>[39m
+        [36m<div[39m
+          [33mclass[
+39m=[32m"Toastify"[3
+9m
+        [36m/>[39m
+      [36m</div>[39m
+    [36m</body>[39m
+
+    [0m [90m 433 
+|[39m         test([
+32m"week8_day5_ordersp
+laced_component_render
+s_search"[39m[33m,[
+39m () [33m=>[39m {
+     [90m 434 |[39m 
+            renderOrde
+rsPlacedComponent()[3
+3m;[39m
+    [31m[1m>[22m[3
+9m[90m 435 |[39m    
+         
+[36mconst[39m 
+searchInput 
+[33m=[39m screen[33
+m.[39mgetByPlaceholde
+rText([35m/Search ord
+ers/i[39m)[33m;[39m
+     [90m     |[39m 
+                      
+                 
+[31m[1m^[22m[39m
+     [90m 436 |[39m 
+            expect(sea
+rchInput)[33m.[39mto
+BeInTheDocument()[33m
+;[39m
+     [90m 437 |[39m 
+        })[33m;[39m
+     [90m 438 |[39m 
+    })[33m;[39m[0m
+
+      at Object.getEle
+mentError (node_module
+s/@testing-library/rea
+ct/node_modules/@testi
+ng-library/dom/dist/co
+nfig.js:37:19)
+      at node_modules/
+@testing-library/react
+/node_modules/@testing
+-library/dom/dist/quer
+y-helpers.js:76:38
+      at node_modules/
+@testing-library/react
+/node_modules/@testing
+-library/dom/dist/quer
+y-helpers.js:52:17
+      at 
+getByPlaceholderText (
+node_modules/@testing-
+library/react/node_mod
+ules/@testing-library/
+dom/dist/query-helpers
+.js:95:19)
+      at 
+Object.<anonymous> (sr
+c/tests/App.test.js:43
+5:40)
+      at TestScheduler
+.scheduleTests (node_m
+odules/@jest/core/buil
+d/TestScheduler.js:333
+:13)
+      at runJest (node
+_modules/@jest/core/bu
+ild/runJest.js:404:19)
+      at _run10000 (no
+de_modules/@jest/core/
+build/cli/index.js:320
+:7)
+      at runCLI (node_
+modules/@jest/core/bui
+ld/cli/index.js:173:3)
+
+Test Suites: 1 
+failed, 1 total
+Tests:       4 
+failed, 27 passed, 31 
+total
+Snapshots:   0 total
+Time:        0.999 s, 
+estimated 1 s
+Ran all test suites.

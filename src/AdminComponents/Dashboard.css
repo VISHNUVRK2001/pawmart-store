@@ -1,0 +1,126 @@
+.dashboard-main {
+    background-color: #f8fafc;
+    /* Subtle off-white/grey background */
+    height: calc(100vh - 72px);
+    overflow-y: auto;
+    /* Enable internal scrolling */
+    padding: 40px 60px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.dashboard-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.dashboard-header h1 {
+    color: #4b0082;
+    /* Deep indigo/purple */
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.header-underline {
+    width: 60px;
+    height: 4px;
+    background-color: #9370db;
+    margin: 0 auto;
+    border-radius: 2px;
+}
+
+/* Stats Grid Layout */
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-bottom: 60px;
+}
+
+.stat-card {
+    padding: 30px 25px;
+    border-radius: 20px;
+    color: white;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.stat-card h3 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    opacity: 0.9;
+}
+
+.stat-card p {
+    font-size: 32px;
+    font-weight: 800;
+    margin: 0;
+}
+
+/* Exact Gradients from Screenshot */
+.card-users {
+    background: linear-gradient(135deg, #5c6bc0, #3949ab);
+}
+
+.card-pets {
+    background: linear-gradient(135deg, #26a69a, #00897b);
+}
+
+.card-orders {
+    background: linear-gradient(135deg, #ff8a65, #f4511e);
+}
+
+.card-reviews {
+    background: linear-gradient(135deg, #ab47bc, #7b1fa2);
+}
+
+/* Table Section Styles */
+.user-list-section {
+    width: 100%;
+}
+
+.list-title {
+    color: #4b0082;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.table-wrapper {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.dashboard-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.dashboard-table th {
+    background-color: #6a1b9a;
+    /* Exact purple from screenshot */
+    color: white;
+    text-align: left;
+    padding: 18px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.dashboard-table td {
+    padding: 16px 20px;
+    font-size: 14px;
+    color: #4a5568;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.dashboard-table tr:last-child td {
+    border-bottom: none;
+}
+
+.dashboard-table tr:hover {
+    background-color: #f8fafc;
+}

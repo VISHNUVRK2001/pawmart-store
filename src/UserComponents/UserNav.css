@@ -1,0 +1,346 @@
+.user-nav {
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    /* Stronger gradient: dark slate/blue */
+    height: 72px;
+    /* Standard height for this template */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 48px;
+    color: #ffffff;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.user-nav-brand h1 {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    color: white;
+    margin: 0;
+}
+
+.user-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-right: 24px;
+}
+
+.user-info {
+    color: #cbd5e0;
+    /* The specific blue-gray for the username/role */
+    font-size: 14px;
+    margin-right: 10px;
+    font-weight: 400;
+}
+
+.nav-link {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.nav-link:hover {
+    color: #cbd5e0;
+}
+
+/* Dropdown specific pixel-perfection */
+.nav-dropdown {
+    position: relative;
+    display: flex;
+    align-items: center;
+    color: white;
+    /* Ensure text is white */
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #ffffff;
+    min-width: 150px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    border-radius: 4px;
+    margin-top: 0;
+    padding-top: 10px;
+    z-index: 9999;
+}
+
+.dropdown-content a {
+    color: #1a374d;
+    padding: 12px 20px;
+    text-decoration: none;
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.dropdown-content a:hover {
+    background-color: #f7fafc;
+}
+
+.nav-dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.cart-link-wrapper {
+    position: relative;
+    margin-right: 0;
+}
+
+.cart-count {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    background-color: #e53e3e;
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 50%;
+}
+
+/* Cart Dropdown Styles */
+.cart-dropdown {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 300px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    z-index: 1000;
+    margin-top: 15px;
+    color: #1a202c;
+    animation: fadeIn 0.2s ease-out;
+}
+
+.cart-dropdown::before {
+    content: '';
+    position: absolute;
+    top: -8px;
+    right: 15px;
+    border-width: 0 8px 8px 8px;
+    border-style: solid;
+    border-color: transparent transparent white transparent;
+}
+
+.cart-dropdown-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #edf2f7;
+    padding-bottom: 10px;
+}
+
+.cart-dropdown-header h3 {
+    margin: 0;
+    font-size: 18px;
+    color: #e53e3e;
+    /* Standard Red title color from reference might be different but using brand/alert color or black */
+    color: #c53030;
+}
+
+.close-cart {
+    cursor: pointer;
+    font-size: 20px;
+    color: #718096;
+}
+
+.cart-items-list {
+    max-height: 250px;
+    overflow-y: auto;
+    margin-bottom: 15px;
+}
+
+.cart-dropdown-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #f7fafc;
+}
+
+.cart-dropdown-item:last-child {
+    border-bottom: none;
+}
+
+.cart-item-info h4 {
+    margin: 0 0 5px 0;
+    font-size: 14px;
+    color: #2d3748;
+}
+
+.cart-item-info p {
+    margin: 0;
+    font-size: 12px;
+    color: #718096;
+}
+
+.empty-cart-text {
+    text-align: center;
+    color: #718096;
+    font-style: italic;
+    padding: 20px 0;
+}
+
+.cart-dropdown-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.btn-clear-cart {
+    flex: 1;
+    background-color: #e53e3e;
+    /* Red */
+    color: white;
+    border: none;
+    padding: 8px;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.btn-clear-cart:hover {
+    background-color: #c53030;
+}
+
+.btn-checkout-cart {
+    flex: 1;
+    background-color: #38a169;
+    /* Green */
+    color: white;
+    border: none;
+    padding: 8px;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.btn-checkout-cart:hover {
+    background-color: #2f855a;
+}
+
+/* Logout Button: Pixel Perfect Match */
+.logout-btn {
+    background-color: #ffffff;
+    color: #000000;
+    border: none;
+    padding: 8px 24px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    transition: transform 0.1s;
+}
+
+.logout-btn:hover {
+    background-color: #f1f5f9;
+}
+
+/* Logout Modal with Animation */
+.logout-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(4px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10000;
+    animation: fadeIn 0.3s ease-out;
+}
+
+.logout-modal-content {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 320px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    animation: scaleUp 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.logout-modal-content h3 {
+    margin: 0 0 10px 0;
+    color: #1a202c;
+    font-size: 20px;
+}
+
+.logout-modal-content p {
+    color: #4a5568;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.logout-modal-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.btn-confirm-logout {
+    background-color: #e53e3e;
+    /* Red for destructive action */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-confirm-logout:hover {
+    background-color: #c53030;
+}
+
+.btn-cancel-logout {
+    background-color: #e2e8f0;
+    color: #2d3748;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-cancel-logout:hover {
+    background-color: #cbd5e0;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes scaleUp {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}

@@ -1,0 +1,184 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "userName": "demoadmin",
+      "email": "admin@pawmart.com",
+      "mobile": "9876543210",
+      "password": "password123",
+      "role": "Admin"
+    },
+    {
+      "id": "2",
+      "userName": "demouser",
+      "email": "user@pawmart.com",
+      "mobile": "1234567890",
+      "password": "password123",
+      "role": "User"
+    },
+    {
+      "userName": "admin",
+      "email": "admin@gmail.com",
+      "mobile": "7306178971",
+      "password": "admin123",
+      "role": "Admin",
+      "id": "TQ028Xz"
+    },
+    {
+      "userName": "admin",
+      "email": "admin1@gmail.com",
+      "mobile": "7306178971",
+      "password": "admin123",
+      "role": "Admin",
+      "id": "GYMQY0p"
+    },
+    {
+      "id": "e95e",
+      "userName": "vishnu",
+      "email": "vishnu@gmail.com",
+      "mobile": "7306178971",
+      "password": "vrk@2001",
+      "role": "User"
+    },
+    {
+      "id": "ff1d",
+      "userName": "vishnu123",
+      "email": "vishnu123@gmail.com",
+      "mobile": "1234567890",
+      "password": "vishnu123",
+      "role": "User"
+    },
+    {
+      "userName": "demoUser1",
+      "email": "demouser1@gmail.com",
+      "mobile": "1234567890",
+      "password": "demouser",
+      "role": "User",
+      "id": "zb4rQMP"
+    },
+    {
+      "userName": "admin123",
+      "email": "admin123@gmail.com",
+      "mobile": "1234567890",
+      "password": "admin123",
+      "role": "Admin",
+      "id": "0Ijn1Zz"
+    },
+    {
+      "userName": "react123",
+      "email": "react123@gmail.com",
+      "mobile": "1234567890",
+      "password": "react123",
+      "role": "User",
+      "id": "2WjoGjm"
+    },
+    {
+      "userName": "demouser",
+      "email": "demouser@gmail.com",
+      "mobile": "1234567890",
+      "password": "demouser",
+      "role": "User",
+      "id": "x6AyqB7"
+    },
+    {
+      "userName": "demouser",
+      "email": "hexoya5180@iaciu.com",
+      "mobile": "7306178971",
+      "password": "demo123",
+      "role": "User",
+      "id": "nPmrEga"
+    }
+  ],
+  "pets": [
+    {
+      "dogName": "Lucy",
+      "breed": "pom",
+      "age": "2",
+      "price": "200000",
+      "stock": "10",
+      "category": "Adult",
+      "image": "http://localhost:8080/data_images/lucy.jpeg",
+      "id": 1
+    },
+    {
+      "dogName": "Rose",
+      "breed": "pom",
+      "age": "1",
+      "price": "10000",
+      "stock": "10",
+      "category": "Puppy",
+      "image": "http://localhost:8080/data_images/rose.jpg",
+      "id": 2
+    }
+  ],
+  "orders": [
+    {
+      "userId": "zb4rQMP",
+      "userName": "demoUser1",
+      "date": "08/02/2026",
+      "total": 40000,
+      "status": "OutForDelivery",
+      "shipTo": "sadadf",
+      "billTo": "dvs",
+      "items": [
+        {
+          "dogName": "Jimmy",
+          "breed": "Golden Retrievers",
+          "age": "1",
+          "price": "10000",
+          "stock": 50,
+          "category": "Puppy",
+          "image": "http://localhost:8080/data_images/jimmy.jpg",
+          "id": 1,
+          "quantity": 4
+        }
+      ],
+      "id": 1
+    },
+    {
+      "user": "x6AyqB7",
+      "orderItems": [
+        {
+          "dog": {
+            "dogName": "Lucy",
+            "breed": "pom",
+            "age": "2",
+            "price": "200000",
+            "stock": "10",
+            "category": "Adult",
+            "image": "http://localhost:8080/data_images/lucy.jpeg",
+            "id": 1,
+            "quantity": 2
+          },
+          "quantity": 2
+        }
+      ],
+      "shippingAddress": "dfvfds",
+      "billingAddress": "svs",
+      "id": 2
+    },
+    {
+      "userId": "x6AyqB7",
+      "orderItems": [
+        {
+          "dog": {
+            "dogName": "Lucy",
+            "breed": "pom",
+            "age": "2",
+            "price": "200000",
+            "stock": "10",
+            "category": "Adult",
+            "image": "http://localhost:8080/data_images/lucy.jpeg",
+            "id": 1,
+            "quantity": 3
+          },
+          "quantity": 3
+        }
+      ],
+      "shippingAddress": "sdvrs",
+      "billingAddress": "dfvsv",
+      "id": 3
+    }
+  ],
+  "reviews": []
+}

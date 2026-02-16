@@ -1,0 +1,254 @@
+﻿
+> pawmart-react@0.1.0 test
+> react-scripts test --watchAll=false
+
+  console.warn
+    ΓÜá∩╕Å React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+
+    [0m [90m 27 |[39m     describe([32m"AdminNav Component"[39m[33m,[39m () [33m=>[39m {
+     [90m 28 |[39m         [36mconst[39m renderAdminNavComponent [33m=[39m (props [33m=[39m {}) [33m=>[39m {
+    [31m[1m>[22m[39m[90m 29 |[39m             [36mreturn[39m render(
+     [90m    |[39m                          [31m[1m^[22m[39m
+     [90m 30 |[39m                 [33m<[39m[33mProvider[39m store[33m=[39m{store}[33m>[39m
+     [90m 31 |[39m                     [33m<[39m[33mQueryClientProvider[39m client[33m=[39m{queryClient}[33m>[39m
+     [90m 32 |[39m                         [33m<[39m[33mRouter[39m[33m>[39m[0m
+
+      at warnOnce (node_modules/react-router/lib/deprecations.ts:9:13)
+      at logDeprecation (node_modules/react-router/lib/deprecations.ts:14:3)
+      at Object.logV6DeprecationWarnings [as UNSAFE_logV6DeprecationWarnings] (node_modules/react-router/lib/deprecations.ts:26:5)
+      at node_modules/react-router-dom/index.tsx:816:25
+      at commitHookEffectListMount (node_modules/react-dom/cjs/react-dom.development.js:23189:26)
+      at commitPassiveMountOnFiber (node_modules/react-dom/cjs/react-dom.development.js:24970:11)
+      at commitPassiveMountEffects_complete (node_modules/react-dom/cjs/react-dom.development.js:24930:9)
+      at commitPassiveMountEffects_begin (node_modules/react-dom/cjs/react-dom.development.js:24917:7)
+      at commitPassiveMountEffects (node_modules/react-dom/cjs/react-dom.development.js:24905:3)
+      at flushPassiveEffectsImpl (node_modules/react-dom/cjs/react-dom.development.js:27078:3)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom.development.js:27023:14)
+      at node_modules/react-dom/cjs/react-dom.development.js:26808:9
+      at flushActQueue (node_modules/react/cjs/react.development.js:2667:24)
+      at act (node_modules/react/cjs/react.development.js:2582:11)
+      at node_modules/@testing-library/react/dist/act-compat.js:47:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:180:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:271:10)
+      at renderAdminNavComponent (src/tests/App.test.js:29:26)
+      at Object.<anonymous> (src/tests/App.test.js:51:13)
+      at TestScheduler.scheduleTests (node_modules/@jest/core/build/TestScheduler.js:333:13)
+      at runJest (node_modules/@jest/core/build/runJest.js:404:19)
+      at _run10000 (node_modules/@jest/core/build/cli/index.js:320:7)
+      at runCLI (node_modules/@jest/core/build/cli/index.js:173:3)
+
+  console.warn
+    ΓÜá∩╕Å React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+    [0m [90m 27 |[39m     describe([32m"AdminNav Component"[39m[33m,[39m () [33m=>[39m {
+     [90m 28 |[39m         [36mconst[39m renderAdminNavComponent [33m=[39m (props [33m=[39m {}) [33m=>[39m {
+    [31m[1m>[22m[39m[90m 29 |[39m             [36mreturn[39m render(
+     [90m    |[39m                          [31m[1m^[22m[39m
+     [90m 30 |[39m                 [33m<[39m[33mProvider[39m store[33m=[39m{store}[33m>[39m
+     [90m 31 |[39m                     [33m<[39m[33mQueryClientProvider[39m client[33m=[39m{queryClient}[33m>[39m
+     [90m 32 |[39m                         [33m<[39m[33mRouter[39m[33m>[39m[0m
+
+      at warnOnce (node_modules/react-router/lib/deprecations.ts:9:13)
+      at logDeprecation (node_modules/react-router/lib/deprecations.ts:14:3)
+      at Object.logV6DeprecationWarnings [as UNSAFE_logV6DeprecationWarnings] (node_modules/react-router/lib/deprecations.ts:37:5)
+      at node_modules/react-router-dom/index.tsx:816:25
+      at commitHookEffectListMount (node_modules/react-dom/cjs/react-dom.development.js:23189:26)
+      at commitPassiveMountOnFiber (node_modules/react-dom/cjs/react-dom.development.js:24970:11)
+      at commitPassiveMountEffects_complete (node_modules/react-dom/cjs/react-dom.development.js:24930:9)
+      at commitPassiveMountEffects_begin (node_modules/react-dom/cjs/react-dom.development.js:24917:7)
+      at commitPassiveMountEffects (node_modules/react-dom/cjs/react-dom.development.js:24905:3)
+      at flushPassiveEffectsImpl (node_modules/react-dom/cjs/react-dom.development.js:27078:3)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom.development.js:27023:14)
+      at node_modules/react-dom/cjs/react-dom.development.js:26808:9
+      at flushActQueue (node_modules/react/cjs/react.development.js:2667:24)
+      at act (node_modules/react/cjs/react.development.js:2582:11)
+      at node_modules/@testing-library/react/dist/act-compat.js:47:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:180:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:271:10)
+      at renderAdminNavComponent (src/tests/App.test.js:29:26)
+      at Object.<anonymous> (src/tests/App.test.js:51:13)
+      at TestScheduler.scheduleTests (node_modules/@jest/core/build/TestScheduler.js:333:13)
+      at runJest (node_modules/@jest/core/build/runJest.js:404:19)
+      at _run10000 (node_modules/@jest/core/build/cli/index.js:320:7)
+      at runCLI (node_modules/@jest/core/build/cli/index.js:173:3)
+
+node.exe : PASS 
+src/tests/App.test.js
+At line:1 char:1
++ & "C:\Program Files\
+nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo 
+...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~
+    + CategoryInfo    
+          : 
+NotSpecified    : 
+(PASS src/tests/A    
+pp.test.js:String)    
+ [], RemoteException
+    + 
+FullyQualifiedErr    
+orId : NativeComman   
+ dError
+ 
+  Week7 Day5
+    AdminNav Component
+      ΓêÜ week7_day5_a
+dminnav_component_rend
+ers_with_home_link 
+(59 ms)
+      ΓêÜ week7_day5_a
+dminnav_component_rend
+ers_with_dashboard_pet
+s_orders_and_reviews_l
+ink (4 ms)
+    UserNav Component
+      ΓêÜ week7_day5_u
+sernav_component_rende
+rs_with_home_link (5 
+ms)
+      ΓêÜ week7_day5_u
+sernav_component_rende
+rs_with_pets_and_revie
+w_dropdown (3 ms)
+      ΓêÜ week7_day5_u
+sernav_component_rende
+rs_with_logout_button 
+(2 ms)
+    HomePage Component
+      ΓêÜ week7_day5_h
+omepage_component_rend
+ers_with_contact_us_he
+ading (3 ms)
+      ΓêÜ week7_day5_h
+omepage_component_rend
+ers_heading (3 ms)
+  Week7 Day6
+    Login Component
+      ΓêÜ week7_day6_l
+ogin_component_renders
+_with_brand_heading 
+(5 ms)
+      ΓêÜ week7_day6_l
+ogin_component_renders
+_with_login_heading 
+(2 ms)
+      ΓêÜ week7_day6_l
+ogin_component_renders
+_with_email_placeholde
+r (3 ms)
+      ΓêÜ week7_day6_l
+ogin_component_renders
+_with_password_placeho
+lder (2 ms)
+      ΓêÜ week7_day6_l
+ogin_component_renders
+_with_forgot_password_
+link (3 ms)
+      ΓêÜ week7_day6_l
+ogin_component_renders
+_with_signup_link (2 
+ms)
+      ΓêÜ week7_day6_l
+ogin_component_shows_v
+alidation_errors_when_
+submit_empty (25 ms)
+    PetForm Component
+      ΓêÜ week7_day6_p
+etform_component_rende
+rs_with_heading_add_ne
+w_pet (5 ms)
+      ΓêÜ week7_day6_p
+etform_component_shows
+_validation_errors_whe
+n_submit_empty (8 ms)
+  Week8 Day1
+    Error Page 
+Component
+      ΓêÜ week8_day1_e
+rrorpage_component_ren
+ders_with_heading (1 
+ms)
+      ΓêÜ week8_day1_e
+rrorpage_component_ren
+ders_with_content (2 
+ms)
+  Week8 Day2
+    renderAdminViewPet
+sComponent 
+      ΓêÜ week8_day2_a
+dminviewpets_component
+_renders_with_heading_
+manage_pets (17 ms)
+      ΓêÜ week8_day2_a
+dminviewpets_component
+_renders_search_input 
+(3 ms)
+  Week8 Day3
+    UserReview 
+Component
+      ΓêÜ week8_day3_u
+serreview_component_re
+nders_heading_share_yo
+ur_thoughts (2 ms)
+      ΓêÜ week8_day3_u
+serreview_component_re
+nders_textarea (2 ms)
+      ΓêÜ week8_day3_u
+serreview_component_re
+nders_submit_button 
+(3 ms)
+    UserMyReview 
+Component
+      ΓêÜ week8_day3_u
+sermyreview_component_
+renders_heading (3 ms)
+  Week8 Day4
+    UserViewOrders
+      ΓêÜ week8_day4_u
+servieworders_componen
+t_renders_heading (2 
+ms)
+  Week8 Day5
+    OrderPlaced
+      ΓêÜ week8_day5_o
+rdersplaced_component_
+renders_heading (2 ms)
+      ΓêÜ week8_day5_o
+rdersplaced_component_
+renders_search (2 ms)
+  Week8 Day6
+    Signup Component
+      ΓêÜ week8_Day6_s
+ignup_component_render
+s_heading (6 ms)
+    ForgotPassword 
+Component
+      ΓêÜ week8_Day6_f
+orgotpassword_componen
+t_renders_heading (4 
+ms)
+  Week9 Day1 ΓÇö 
+AdminViewReviews 
+Component
+    ΓêÜ week9_Day1_adm
+inviewreviews_componen
+t_renders_heading (5 
+ms)
+    ΓêÜ week9_Day1_adm
+inviewreviews_componen
+t_renders_search_input
+ (4 ms)
+
+Test Suites: 1 
+passed, 1 total
+Tests:       31 
+passed, 31 total
+Snapshots:   0 total
+Time:        0.967 s, 
+estimated 1 s
+Ran all test suites.

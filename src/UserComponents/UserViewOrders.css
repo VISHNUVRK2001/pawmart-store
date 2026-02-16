@@ -1,0 +1,418 @@
+.order-history-container {
+    padding: 40px 10%;
+    background-color: #f8fafc;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.history-title {
+    font-size: 32px;
+    color: #1a374d;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+.orders-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.order-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border-left: 8px solid #5a189a;
+    /* Dark purple border from UI */
+    position: relative;
+}
+
+.order-header h3 {
+    font-size: 18px;
+    color: #1a202c;
+    margin-bottom: 10px;
+}
+
+.order-header p {
+    margin: 4px 0;
+    font-size: 14px;
+    color: #4a5568;
+}
+
+.order-status span {
+    font-weight: bold;
+    color: #2d3748;
+}
+
+.order-items-summary {
+    margin: 20px 0;
+    background-color: #fcfcfc;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.item-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 15px;
+    font-size: 14px;
+    color: #2d3748;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.item-row:last-child {
+    border-bottom: none;
+}
+
+.order-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.btn-track {
+    background-color: #3182ce;
+    /* Blue */
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-view {
+    background-color: #38a169;
+    /* Green */
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-cancel {
+    background-color: #e53e3e;
+    /* Red */
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-track:hover,
+.btn-view:hover,
+.btn-cancel:hover {
+    opacity: 0.9;
+}
+
+/* Tracking Modal */
+.tracking-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    backdrop-filter: blur(2px);
+}
+
+.tracking-modal-content {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 600px;
+    max-width: 90%;
+    position: relative;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.modal-header-track {
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.modal-header-track h3 {
+    margin: 0;
+    color: #333;
+    font-size: 18px;
+}
+
+.close-track-btn {
+    position: absolute;
+    right: -10px;
+    top: -20px;
+    font-size: 24px;
+    cursor: pointer;
+    color: #999;
+}
+
+.close-track-btn:hover {
+    color: #333;
+}
+
+/* Progress Stepper */
+.progress-track {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    margin-top: 20px;
+}
+
+.progress-track::before {
+    content: '';
+    position: absolute;
+    top: 15px;
+    /* Half of circle height */
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: #e0e0e0;
+    z-index: 0;
+}
+
+.step {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    width: 20%;
+}
+
+.circle {
+    width: 30px;
+    height: 30px;
+    background: #e0e0e0;
+    border-radius: 50%;
+    margin: 0 auto 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    font-size: 12px;
+    transition: background 0.3s;
+}
+
+.step.active .circle,
+.step.completed .circle {
+    background: #4caf50;
+    /* Green */
+}
+
+.step-label {
+    font-size: 12px;
+    color: #999;
+    font-weight: 500;
+}
+
+.step.active .step-label,
+.step.completed .step-label {
+    color: #333;
+    font-weight: bold;
+}
+
+/* Progress Line Fill */
+.progress-fill {
+    position: absolute;
+    top: 15px;
+    left: 0;
+    height: 4px;
+    background: #4caf50;
+    transition: width 0.3s ease;
+    z-index: 0;
+}
+
+/* Cancel Confirmation Modal */
+.cancel-modal-content {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 400px;
+    max-width: 90%;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    animation: slideUp 0.3s ease-out;
+}
+
+.cancel-modal-content h3 {
+    margin: 0 0 25px 0;
+    color: #333;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.cancel-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.btn-confirm-cancel {
+    background-color: #e53e3e;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-deny-cancel {
+    background-color: #e2e8f0;
+    color: #4a5568;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-confirm-cancel:hover {
+    background-color: #c53030;
+}
+
+.btn-deny-cancel:hover {
+    background-color: #cbd5e0;
+}
+
+/* Items Modal */
+.items-modal-content {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 500px;
+    max-width: 90%;
+    position: relative;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    animation: slideUp 0.3s ease-out;
+    text-align: left;
+}
+
+.modal-header-items {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #f0f0f0;
+    padding-bottom: 15px;
+}
+
+.modal-header-items h3 {
+    margin: 0;
+    color: #333;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.close-items-btn {
+    font-size: 28px;
+    cursor: pointer;
+    color: #999;
+    line-height: 1;
+}
+
+.close-items-btn:hover {
+    color: #333;
+}
+
+.items-list-modal {
+    max-height: 60vh;
+    overflow-y: auto;
+    margin-bottom: 20px;
+    padding-right: 5px;
+    /* For scrollbar space */
+}
+
+/* Custom Scrollbar for items list */
+.items-list-modal::-webkit-scrollbar {
+    width: 6px;
+}
+
+.items-list-modal::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.items-list-modal::-webkit-scrollbar-thumb {
+    background: #cbd5e0;
+    border-radius: 3px;
+}
+
+.item-row-modal {
+    display: flex;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #f7fafc;
+}
+
+.item-row-modal:last-child {
+    border-bottom: none;
+}
+
+.item-img-modal {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-right: 15px;
+    border: 1px solid #e2e8f0;
+}
+
+.item-details-modal {
+    flex: 1;
+}
+
+.item-details-modal h4 {
+    margin: 0 0 5px 0;
+    font-size: 16px;
+    color: #2d3748;
+}
+
+.item-details-modal p {
+    margin: 2px 0;
+    font-size: 13px;
+    color: #718096;
+}
+
+.item-total-modal {
+    font-weight: bold;
+    color: #2d3748;
+    font-size: 15px;
+}
+
+.modal-footer-items {
+    border-top: 1px solid #f0f0f0;
+    padding-top: 15px;
+    text-align: right;
+}
+
+.modal-footer-items h3 {
+    margin: 0;
+    color: #2d3748;
+    font-size: 18px;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

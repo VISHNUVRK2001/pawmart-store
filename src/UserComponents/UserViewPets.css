@@ -1,0 +1,313 @@
+/* Main Page Layout */
+.user-pets-page {
+    padding: 40px 5%;
+    background-color: #f7fafc;
+    min-height: 100vh;
+}
+
+/* Header Container for Title and Search */
+.pets-header-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.page-heading {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #1a374d;
+}
+
+.search-container {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    /* Ensure it takes full width to center input */
+}
+
+
+.user-search-input {
+    width: 400px;
+    padding: 12px 20px;
+    border: 1px solid #e2e8f0;
+    border-radius: 25px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    outline: none;
+    transition: all 0.3s;
+    text-align: center;
+    /* Center text inside input as well if desired, or keep left */
+}
+
+.user-search-input:focus {
+    border-color: #3182ce;
+    box-shadow: 0 0 0 3px rgba(49, 130, 206, 0.1);
+}
+
+.user-pets-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.user-pet-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    /* Slightly stronger shadow */
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.user-pet-card:hover {
+    transform: translateY(-5px);
+}
+
+.user-pet-card img {
+    width: 100%;
+    height: 250px;
+    /* Increased from 180px */
+    object-fit: cover;
+}
+
+.pet-details {
+    padding: 20px;
+}
+
+.pet-details h3 {
+    font-size: 22px;
+    /* Increased from 18px */
+    color: #1a202c;
+    margin-bottom: 8px;
+    font-weight: 800;
+}
+
+.price {
+    color: #4a5568;
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.pet-details p {
+    font-size: 14px;
+    /* Increased from 13px */
+    color: #718096;
+    margin: 4px 0;
+}
+
+.pet-details .stock-low {
+    color: #dd6b20;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.pet-details .stock-ok {
+    color: #38a169;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.stock-ok {
+    color: #38a169;
+    font-weight: bold;
+}
+
+.qty-select {
+    margin: 15px 0;
+    display: flex;
+    flex-direction: column;
+    /* Stack vertically */
+    align-items: center;
+    /* Align center */
+    gap: 5px;
+    padding: 0 10px;
+    /* Add some padding if needed */
+}
+
+.qty-select span {
+    font-size: 14px;
+    color: #4a5568;
+    font-weight: 500;
+    margin-left: 2px;
+}
+
+.qty-select select {
+    width: 100%;
+    /* Full width */
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #cbd5e0;
+    background-color: white;
+    font-size: 14px;
+}
+
+.btn-add-cart {
+    width: 100%;
+    background-color: #ffb703;
+    /* Yellow */
+    color: black;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.pet-footer-btns {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-secondary {
+    flex: 1;
+    background-color: #2d3748;
+    /* Dark Grey */
+    color: white;
+    border: none;
+    padding: 8px 5px;
+    border-radius: 5px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+/* ... Previous ViewPets CSS ... */
+.review-floater-overlay {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.25);
+    display: flex;
+    align-items: flex-end;
+    z-index: 4000;
+}
+
+.review-floater-modal {
+    width: 100%;
+    height: 45vh;
+    background: white;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+    padding: 30px 10%;
+    box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.15);
+    animation: slideUp 0.4s ease-out;
+    overflow-y: auto;
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(100%);
+    }
+
+    to {
+        transform: translateY(0);
+    }
+}
+
+.floater-header {
+    position: relative;
+    text-align: center;
+    border-bottom: 2px solid #f1f1f1;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.floater-header h3 {
+    margin: 0;
+    font-size: 22px;
+    color: #2d3748;
+    font-weight: 700;
+}
+
+.close-floater {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 18px;
+    color: #a0aec0;
+    transition: color 0.2s;
+}
+
+.close-floater:hover {
+    color: #e53e3e;
+}
+
+.review-entry {
+    border-bottom: 1px solid #edf2f7;
+    padding: 30px 10%;
+    /* More horizontal padding to center text better */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.review-entry:last-child {
+    border-bottom: none;
+}
+
+.stars {
+    color: #ecc94b;
+    margin: 8px 0 15px 0;
+    font-size: 16px;
+    letter-spacing: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.review-content {
+    font-size: 14px;
+    /* Slightly smaller to match ref */
+    color: #718096;
+    /* Lighter grey */
+    margin-bottom: 10px;
+    line-height: 1.6;
+    font-weight: 400;
+    max-width: 90%;
+}
+
+.review-date {
+    font-size: 11px;
+    color: #cbd5e0;
+    margin-top: 5px;
+    font-style: italic;
+}
+
+/* Pagination Controls */
+.pagination-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.btn-pagination {
+    background-color: #e2e8f0;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #4a5568;
+}
+
+.btn-pagination:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.page-info {
+    font-weight: bold;
+    color: #2d3748;
+}

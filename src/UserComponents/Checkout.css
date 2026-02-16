@@ -1,0 +1,209 @@
+.checkout-page {
+    /* Reference has a clean white/light background.
+       Removing flex centering that might cause scroll issues on small screens */
+    background-color: #fdfaf6;
+    /* Warm light background */
+    min-height: 100vh;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    /* Prevents vertical centering which causes scroll issues */
+    overflow-y: auto;
+    /* Allow scroll if needed, but only on body */
+}
+
+.checkout-container {
+    background: white;
+    width: 600px;
+    padding: 0;
+    /* Removing internal padding to let sections fill */
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    /* Contains children */
+}
+
+.checkout-title {
+    text-align: center;
+    color: #1a202c;
+    margin: 30px 0 20px 0;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.section-title {
+    font-size: 16px;
+    color: #4a5568;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.invoice-section {
+    background-color: #fffbef;
+    /* Light Yellow from reference */
+    padding: 30px;
+    margin: 0 30px 20px 30px;
+    /* Inset from container */
+    border-radius: 8px;
+    border: 1px solid #fef3c7;
+}
+
+.invoice-items {
+    margin-bottom: 20px;
+}
+
+.invoice-item {
+    background-color: white;
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    border: 1px solid #fef3c7;
+    /* Matching the container border subtly */
+}
+
+.invoice-item:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.item-name {
+    font-weight: 600;
+    color: #2d3748;
+    font-size: 15px;
+    margin: 0 0 5px 0;
+}
+
+.item-qty,
+.item-price {
+    font-size: 13px;
+    color: #718096;
+    margin: 2px 0;
+}
+
+.total-row {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 2px solid #ed8936;
+    /* Orange line */
+    color: #d69e2e;
+    /* Orange/Gold text */
+    font-size: 18px;
+    font-weight: 700;
+    display: flex;
+    justify-content: space-between;
+    /* "Total Amount: ...  Value" */
+}
+
+.details-section {
+    background-color: #f7fafc;
+    /* Light blue/grey section for details */
+    padding: 30px;
+    margin: 0 30px 30px 30px;
+    border-radius: 8px;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #4a5568;
+    margin-bottom: 5px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #e2e8f0;
+    border-radius: 4px;
+    font-size: 14px;
+    background: white;
+    box-sizing: border-box;
+    /* Important for padding */
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #3182ce;
+}
+
+.btn-place-order {
+    background-color: #2eb85c;
+    /* Green from reference */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 10px;
+    /* Aligned left explicitly */
+    display: inline-block;
+    width: auto;
+}
+
+.btn-place-order:hover {
+    background-color: #228f46;
+}
+
+/* Success Modal */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.success-modal {
+    background: white;
+    padding: 30px 50px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    animation: popIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes popIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.success-modal p {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #2d3748;
+}
+
+.success-modal button {
+    background-color: #3182ce;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.1s;
+}
+
+.success-modal button:hover {
+    transform: translateY(-2px);
+}
