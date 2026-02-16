@@ -1,3 +1,3 @@
-const API_URL = 'http://localhost:8080'; // Defaulting to 8080 as per common backend practices, can be adjusted.
+const API_URL = process.env.REACT_APP_API_URL || 'http://localhost:8080';
 
 export default API_URL;
