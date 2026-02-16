@@ -73,10 +73,6 @@
 
 ---
 
-## 📸 Screenshots
 
-*(Add screenshots of your Dashboard, Pet View, and Order Tracking here if you like!)*
-
----
 
 ### Made with ❤️ by Vishnu
