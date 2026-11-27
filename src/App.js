@@ -20,6 +20,7 @@ import AdminViewReviews from "./AdminComponents/AdminViewReviews";
 import OrderPlaced from "./AdminComponents/OrderPlaced";
 import ErrorPage from "./Components/ErrorPage";
 import PrivateRoute from "./Components/PrivateRoute";
+import PortfolioButton from "./Components/PortfolioButton";
 
 // Import User Components
 import UserViewPets from "./UserComponents/UserViewPets";
@@ -50,6 +51,7 @@ function App() {
                 <CartProvider>
                     <Router>
                         <NavigationWrapper />
+                        <PortfolioButton />
                         <Routes>
                             {/* LOGIN IS NOW THE LANDING PAGE */}
                             <Route path="/" element={<Login />} />

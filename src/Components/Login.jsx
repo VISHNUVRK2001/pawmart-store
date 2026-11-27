@@ -10,8 +10,23 @@ const Login = () => {
     const [email, setEmail] = useState('');
     const [password, setPassword] = useState('');
     const [showPassword, setShowPassword] = useState(false);
+    const [showDemoCredentials, setShowDemoCredentials] = useState(true);
     const [errors, setErrors] = useState({});
     const navigate = useNavigate();
+
+    const handleFillCredentials = (type) => {
+        if (type === 'admin') {
+            setEmail('demoadmin');
+            setPassword('password123');
+        } else {
+            setEmail('demouser');
+            setPassword('password123');
+        }
+        setErrors({});
+        toast.info(`Filled ${type === 'admin' ? 'Admin' : 'User'} credentials!`, {
+            autoClose: 1500
+        });
+    };
 
     const validate = () => {
         let tempErrors = {};
@@ -130,6 +145,64 @@ const Login = () => {
                     </div>
                 </div>
             </div>
+
+            {/* Guest Demo Credentials Floating Responsive Popup */}
+            {showDemoCredentials ? (
+                <div className="demo-credentials-popup" aria-label="Demo Credentials">
+                    <div className="demo-popup-header">
+                        <div className="demo-popup-title">
+                            <span className="demo-icon">🔑</span>
+                            <span>Guest Demo Logins</span>
+                        </div>
+                        <button
+                            type="button"
+                            className="demo-close-btn"
+                            onClick={() => setShowDemoCredentials(false)}
+                            title="Minimize demo credentials"
+                            aria-label="Minimize"
+                        >
+                            ✕
+                        </button>
+                    </div>
+                    <p className="demo-popup-subtitle">Click a role to auto-fill credentials:</p>
+                    <div className="demo-accounts-list">
+                        <div className="demo-account-card" onClick={() => handleFillCredentials('user')}>
+                            <div className="demo-card-info">
+                                <span className="demo-badge user-badge">Customer (User)</span>
+                                <div className="demo-cred-row">
+                                    <span>User:</span> <code>demouser</code>
+                                </div>
+                                <div className="demo-cred-row">
+                                    <span>Pass:</span> <code>password123</code>
+                                </div>
+                            </div>
+                            <button type="button" className="demo-autofill-btn">Auto Fill</button>
+                        </div>
+
+                        <div className="demo-account-card" onClick={() => handleFillCredentials('admin')}>
+                            <div className="demo-card-info">
+                                <span className="demo-badge admin-badge">Store Admin</span>
+                                <div className="demo-cred-row">
+                                    <span>User:</span> <code>demoadmin</code>
+                                </div>
+                                <div className="demo-cred-row">
+                                    <span>Pass:</span> <code>password123</code>
+                                </div>
+                            </div>
+                            <button type="button" className="demo-autofill-btn">Auto Fill</button>
+                        </div>
+                    </div>
+                </div>
+            ) : (
+                <button
+                    type="button"
+                    className="demo-minimized-badge"
+                    onClick={() => setShowDemoCredentials(true)}
+                    title="View Demo Credentials"
+                >
+                    🔑 Demo Logins
+                </button>
+            )}
         </div>
     );
 };
