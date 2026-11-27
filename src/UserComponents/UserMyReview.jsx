@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react'; // Force rebuild
-import axios from 'axios';
 import { toast } from 'react-toastify';
-import API_URL from '../apiConfig';
+import localApi from '../services/localApi';
 import './UserMyReview.css';
 
 const UserMyReview = () => {
@@ -16,7 +15,7 @@ const UserMyReview = () => {
     const fetchReviews = async () => {
         const userId = localStorage.getItem('userId') || '2';
         try {
-            const response = await axios.get(`${API_URL}/reviews?userId=${userId}&_expand=pet`);
+            const response = await localApi.get(`/reviews?userId=${userId}&_expand=pet`);
             console.log('Fetched Reviews:', response.data); // DEBUG LOG
             // Sort by date desc (optional but good)
             setMyThoughts(response.data);
@@ -34,7 +33,7 @@ const UserMyReview = () => {
         try {
             // Support both _id (mongo) and id (json-server legacy)
             const reviewId = reviewToDelete.id;
-            await axios.delete(`${API_URL}/reviews/${reviewId}`);
+            await localApi.delete(`/reviews/${reviewId}`);
             toast.success("Review deleted.");
             fetchReviews(); // Refresh list
             setReviewToDelete(null);

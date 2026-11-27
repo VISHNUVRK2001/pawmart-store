@@ -1,8 +1,7 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import axios from 'axios';
 import { toast } from 'react-toastify';
-import API_URL from '../apiConfig';
+import localApi from '../services/localApi';
 import './ForgotPassword.css';
 import logo from '../assets/images/logo.jpg';
 import forgotImg from '../assets/images/forgotPassword.png';
@@ -25,7 +24,7 @@ const ForgotPassword = () => {
         }
         setLoading(true);
         try {
-            await axios.post(`${API_URL}/send-otp`, { email });
+            await localApi.post('/send-otp', { email });
             toast.success("OTP sent to your email!");
             setShowOtpInput(true);
         } catch (error) {
@@ -45,7 +44,7 @@ const ForgotPassword = () => {
             return;
         }
         try {
-            await axios.post(`${API_URL}/verify-otp`, { email, otp });
+            await localApi.post('/verify-otp', { email, otp });
             setIsVerified(true);
             toast.success("OTP Verified! Please enter new password.");
         } catch (error) {
@@ -69,13 +68,13 @@ const ForgotPassword = () => {
         }
 
         try {
-            // Fetch user to get ID (needed for JSON Server PATCH)
-            const userRes = await axios.get(`${API_URL}/users?email=${email}`);
+            // Fetch user to get ID
+            const userRes = await localApi.get(`/users?email=${email}`);
             if (userRes.data.length === 0) throw new Error("User not found");
             const userId = userRes.data[0].id;
 
             // Update Password
-            await axios.patch(`${API_URL}/users/${userId}`, {
+            await localApi.patch(`/users/${userId}`, {
                 password: newPassword
             });
             toast.success("Password reset successful! Please login.");
@@ -91,7 +90,7 @@ const ForgotPassword = () => {
             <div className="forgot-card">
                 <div className="forgot-left">
                     <img src={logo} alt="Logo" className="forgot-logo" />
-                    <h1 role="heading">Forgot Password</h1>
+                    <h1>Forgot Password</h1>
                     <p>Enter your email to receive an OTP.</p>
 
                     <div className="input-group">

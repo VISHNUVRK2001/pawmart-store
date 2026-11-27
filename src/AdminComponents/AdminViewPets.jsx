@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
-import axios from 'axios';
-import API_URL from '../apiConfig';
+import localApi from '../services/localApi';
 import './AdminViewPets.css';
 
 const AdminViewPets = () => {
@@ -22,7 +21,7 @@ const AdminViewPets = () => {
 
     const fetchPets = async () => {
         try {
-            const response = await axios.get(`${API_URL}/pets`);
+            const response = await localApi.get('/pets');
             setPets(response.data);
         } catch (error) {
             console.error("Error fetching pets:", error);
@@ -37,7 +36,7 @@ const AdminViewPets = () => {
     const confirmDelete = async () => {
         if (selectedPetId) {
             try {
-                await axios.delete(`${API_URL}/pets/${selectedPetId}`);
+                await localApi.delete(`/pets/${selectedPetId}`);
                 setPets(pets.filter(pet => pet.id !== selectedPetId));
                 setShowDeleteModal(false);
                 setSelectedPetId(null);

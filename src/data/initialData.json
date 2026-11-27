@@ -1,0 +1,271 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "userName": "demoadmin",
+      "email": "admin@pawmart.com",
+      "mobile": "9876543210",
+      "password": "password123",
+      "role": "Admin"
+    },
+    {
+      "id": "2",
+      "userName": "demouser",
+      "email": "user@pawmart.com",
+      "mobile": "1234567890",
+      "password": "password123",
+      "role": "User"
+    },
+    {
+      "userName": "admin",
+      "email": "admin@gmail.com",
+      "mobile": "7306178971",
+      "password": "admin123",
+      "role": "Admin",
+      "id": "TQ028Xz"
+    },
+    {
+      "userName": "admin",
+      "email": "admin1@gmail.com",
+      "mobile": "7306178971",
+      "password": "admin123",
+      "role": "Admin",
+      "id": "GYMQY0p"
+    },
+    {
+      "id": "e95e",
+      "userName": "vishnu",
+      "email": "vishnu@gmail.com",
+      "mobile": "7306178971",
+      "password": "vrk@2001",
+      "role": "User"
+    },
+    {
+      "id": "ff1d",
+      "userName": "vishnu123",
+      "email": "vishnu123@gmail.com",
+      "mobile": "1234567890",
+      "password": "vishnu123",
+      "role": "User"
+    },
+    {
+      "userName": "demoUser1",
+      "email": "demouser1@gmail.com",
+      "mobile": "1234567890",
+      "password": "demouser",
+      "role": "User",
+      "id": "zb4rQMP"
+    },
+    {
+      "userName": "admin123",
+      "email": "admin123@gmail.com",
+      "mobile": "1234567890",
+      "password": "admin123",
+      "role": "Admin",
+      "id": "0Ijn1Zz"
+    },
+    {
+      "userName": "react123",
+      "email": "react123@gmail.com",
+      "mobile": "1234567890",
+      "password": "react123",
+      "role": "User",
+      "id": "2WjoGjm"
+    },
+    {
+      "userName": "demouser",
+      "email": "demouser@gmail.com",
+      "mobile": "1234567890",
+      "password": "demouser",
+      "role": "User",
+      "id": "x6AyqB7"
+    },
+    {
+      "userName": "demouser",
+      "email": "hexoya5180@iaciu.com",
+      "mobile": "7306178971",
+      "password": "demo123",
+      "role": "User",
+      "id": "nPmrEga"
+    }
+  ],
+  "pets": [
+    {
+      "dogName": "Lucy",
+      "breed": "pom",
+      "age": "2",
+      "price": "200000",
+      "stock": "10",
+      "category": "Adult",
+      "image": "/data_images/lucy.jpeg",
+      "id": 1
+    },
+    {
+      "dogName": "Rose",
+      "breed": "pom",
+      "age": "1",
+      "price": "10000",
+      "stock": "10",
+      "category": "Puppy",
+      "image": "/data_images/rose.jpg",
+      "id": 2
+    },
+    {
+      "dogName": "Jimmy",
+      "breed": "Golden Retrievers",
+      "age": "1",
+      "price": "10000",
+      "stock": "50",
+      "category": "Puppy",
+      "image": "/data_images/jimmy.jpg",
+      "id": 3
+    },
+    {
+      "dogName": "Beagle",
+      "breed": "Beagle",
+      "age": "2",
+      "price": "25000",
+      "stock": "15",
+      "category": "Adult",
+      "image": "/data_images/beagle.jpg",
+      "id": 4
+    },
+    {
+      "dogName": "Bruce",
+      "breed": "Bulldog",
+      "age": "3",
+      "price": "30000",
+      "stock": "8",
+      "category": "Adult",
+      "image": "/data_images/bruce.jpg",
+      "id": 5
+    },
+    {
+      "dogName": "Tom",
+      "breed": "Pug",
+      "age": "1",
+      "price": "15000",
+      "stock": "12",
+      "category": "Puppy",
+      "image": "/data_images/Tom.jpg",
+      "id": 6
+    },
+    {
+      "dogName": "Victor",
+      "breed": "German Shepherd",
+      "age": "2",
+      "price": "35000",
+      "stock": "6",
+      "category": "Adult",
+      "image": "/data_images/victor.jpg",
+      "id": 7
+    }
+  ],
+  "orders": [
+    {
+      "userId": "zb4rQMP",
+      "userName": "demoUser1",
+      "date": "08/02/2026",
+      "orderDate": "2026-02-08T10:00:00.000Z",
+      "totalAmount": 40000,
+      "total": 40000,
+      "status": "OutForDelivery",
+      "orderStatus": "OutForDelivery",
+      "shipTo": "sadadf",
+      "shippingAddress": "sadadf",
+      "billTo": "dvs",
+      "billingAddress": "dvs",
+      "orderItems": [
+        {
+          "dog": {
+            "dogName": "Jimmy",
+            "breed": "Golden Retrievers",
+            "age": "1",
+            "price": "10000",
+            "stock": 50,
+            "category": "Puppy",
+            "image": "/data_images/jimmy.jpg",
+            "id": 3
+          },
+          "price": "10000",
+          "quantity": 4
+        }
+      ],
+      "id": 1
+    },
+    {
+      "userId": "x6AyqB7",
+      "userName": "demouser",
+      "user": "x6AyqB7",
+      "orderDate": "2026-02-10T12:00:00.000Z",
+      "totalAmount": 400000,
+      "orderStatus": "Accepted",
+      "orderItems": [
+        {
+          "dog": {
+            "dogName": "Lucy",
+            "breed": "pom",
+            "age": "2",
+            "price": "200000",
+            "stock": "10",
+            "category": "Adult",
+            "image": "/data_images/lucy.jpeg",
+            "id": 1
+          },
+          "quantity": 2
+        }
+      ],
+      "shippingAddress": "dfvfds",
+      "billingAddress": "svs",
+      "id": 2
+    },
+    {
+      "userId": "2",
+      "userName": "demouser",
+      "user": "2",
+      "orderDate": "2026-02-12T14:00:00.000Z",
+      "totalAmount": 600000,
+      "orderStatus": "Pending",
+      "orderItems": [
+        {
+          "dog": {
+            "dogName": "Lucy",
+            "breed": "pom",
+            "age": "2",
+            "price": "200000",
+            "stock": "10",
+            "category": "Adult",
+            "image": "/data_images/lucy.jpeg",
+            "id": 1
+          },
+          "quantity": 3
+        }
+      ],
+      "shippingAddress": "sdvrs",
+      "billingAddress": "dfvsv",
+      "id": 3
+    }
+  ],
+  "reviews": [
+    {
+      "id": "1",
+      "petId": 1,
+      "userId": "2",
+      "userName": "demouser",
+      "petName": "Lucy",
+      "rating": 5,
+      "text": "Lucy is very energetic and healthy! We love our new puppy.",
+      "date": "15/02/2026"
+    },
+    {
+      "id": "2",
+      "petId": 2,
+      "userId": "zb4rQMP",
+      "userName": "demoUser1",
+      "petName": "Rose",
+      "rating": 4,
+      "text": "Rose is such a sweet dog. Delivered safely and on time.",
+      "date": "18/02/2026"
+    }
+  ]
+}

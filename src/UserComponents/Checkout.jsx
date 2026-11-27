@@ -1,9 +1,8 @@
 import React, { useState } from 'react';
 import { useCart } from '../CartContext';
 import { useNavigate } from 'react-router-dom';
+import localApi from '../services/localApi';
 import './Checkout.css';
-
-import API_URL from '../apiConfig';
 
 const Checkout = () => {
     const { cart, setCart } = useCart();
@@ -17,7 +16,6 @@ const Checkout = () => {
         e.preventDefault();
         console.log("Cart Items:", cart); // DEBUG LOG
         const userId = localStorage.getItem('userId') || '2';
-        const userName = localStorage.getItem('userName') || 'demouser';
 
         if (details.shipping && details.billing) {
             try {
@@ -37,16 +35,7 @@ const Checkout = () => {
                 console.log("Order Payload:", orderPayload); // DEBUG LOG
 
                 // 2. Save Order to DB
-                const response = await fetch(`${API_URL}/orders`, {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify(orderPayload)
-                });
-
-                if (!response.ok) {
-                    const errorData = await response.json();
-                    throw new Error(errorData.message || 'Failed to place order');
-                }
+                await localApi.post('/orders', orderPayload);
 
                 // Success
                 setShowSuccess(true);

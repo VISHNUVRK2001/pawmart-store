@@ -60,10 +60,8 @@ function App() {
                             {/* User Workflow Routes */}
                             <Route path="/user/pets" element={<PrivateRoute allowedRole="User"><UserViewPets /></PrivateRoute>} />
                             <Route path="/user/orders" element={<PrivateRoute allowedRole="User"><UserViewOrders /></PrivateRoute>} />
-                            <Route path="/user/orders" element={<PrivateRoute allowedRole="User"><UserViewOrders /></PrivateRoute>} />
                             <Route path="/user/reviews" element={<PrivateRoute allowedRole="User"><UserMyReview /></PrivateRoute>} />
                             <Route path="/user/review/:petId" element={<PrivateRoute allowedRole="User"><UserReview /></PrivateRoute>} />
-                            <Route path="/user/checkout" element={<PrivateRoute allowedRole="User"><Checkout /></PrivateRoute>} />
                             <Route path="/user/checkout" element={<PrivateRoute allowedRole="User"><Checkout /></PrivateRoute>} />
 
                             <Route path="/admin-home" element={<PrivateRoute allowedRole="Admin"><HomePage /></PrivateRoute>} />

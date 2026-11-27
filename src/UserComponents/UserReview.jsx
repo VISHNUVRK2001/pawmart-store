@@ -1,8 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
-import axios from 'axios';
 import { toast } from 'react-toastify';
-import API_URL from '../apiConfig';
+import localApi from '../services/localApi';
 import './UserReview.css';
 
 const UserReview = () => {
@@ -17,7 +16,7 @@ const UserReview = () => {
     useEffect(() => {
         const fetchPet = async () => {
             try {
-                const response = await axios.get(`${API_URL}/pets/${petId}`);
+                const response = await localApi.get(`/pets/${petId}`);
                 setPet(response.data);
             } catch (error) {
                 console.error("Error fetching pet:", error);
@@ -48,7 +47,7 @@ const UserReview = () => {
         };
 
         try {
-            await axios.post(`${API_URL}/reviews`, newReview);
+            await localApi.post('/reviews', newReview);
             toast.success("Review Submitted Successfully!");
             navigate('/user/reviews'); // Go to My Thoughts page
         } catch (error) {

@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import axios from 'axios';
-import API_URL from '../apiConfig';
+import localApi from '../services/localApi';
 import './AdminViewReviews.css';
 
 const AdminViewReviews = () => {
@@ -14,9 +13,9 @@ const AdminViewReviews = () => {
         const fetchData = async () => {
             try {
                 const [reviewsRes, petsRes, usersRes] = await Promise.all([
-                    axios.get(`${API_URL}/reviews`),
-                    axios.get(`${API_URL}/pets`),
-                    axios.get(`${API_URL}/users`)
+                    localApi.get('/reviews'),
+                    localApi.get('/pets'),
+                    localApi.get('/users')
                 ]);
 
                 const reviewsData = reviewsRes.data;

@@ -1,8 +1,7 @@
 import React, { useState } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import { toast } from 'react-toastify';
-import axios from 'axios';
-import API_URL from '../apiConfig';
+import localApi from '../services/localApi';
 import './Login.css';
 import coverImg from '../assets/images/pawmartcover.png';
 import logo from '../assets/images/logo.jpg';
@@ -26,8 +25,8 @@ const Login = () => {
         e.preventDefault();
         if (validate()) {
             try {
-                // Fetch ALL users to avoid JSON Server query issues
-                const response = await axios.get(`${API_URL}/users`);
+                // Fetch ALL users
+                const response = await localApi.get('/users');
                 const allUsers = response.data;
 
                 // Manual match in JavaScript (Case insensitive email, strict password)

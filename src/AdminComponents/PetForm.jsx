@@ -1,8 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
-import axios from 'axios';
 import { toast } from 'react-toastify';
-import API_URL from '../apiConfig';
+import localApi from '../services/localApi';
 import dogCover from '../assets/images/dogcover.jpg';
 import './PetForm.css';
 
@@ -20,7 +19,7 @@ const PetForm = ({ editMode = false }) => {
         if (editMode && id) {
             const fetchPet = async () => {
                 try {
-                    const response = await axios.get(`${API_URL}/pets/${id}`);
+                    const response = await localApi.get(`/pets/${id}`);
                     setFormData(response.data);
                     if (response.data.image) {
                         setImagePreview(response.data.image);
@@ -49,19 +48,6 @@ const PetForm = ({ editMode = false }) => {
         return Object.keys(tempErrors).length === 0;
     };
 
-    const convertToBase64 = (file) => {
-        return new Promise((resolve, reject) => {
-            const fileReader = new FileReader();
-            fileReader.readAsDataURL(file);
-            fileReader.onload = () => {
-                resolve(fileReader.result);
-            };
-            fileReader.onerror = (error) => {
-                reject(error);
-            };
-        });
-    };
-
     const handleSubmit = async (e) => {
         e.preventDefault();
         if (validate()) {
@@ -74,20 +60,12 @@ const PetForm = ({ editMode = false }) => {
                     uploadData.append('image', formData.image);
 
                     try {
-                        const uploadRes = await axios.post(`${API_URL}/upload`, uploadData, {
-                            headers: { 'Content-Type': 'multipart/form-data' }
-                        });
+                        const uploadRes = await localApi.post('/upload', uploadData);
                         imagePath = uploadRes.data.imagePath;
                     } catch (uploadError) {
-                        console.error("Image upload failed, falling back to local path references:", uploadError);
-                        // Fallback purely for dev if server isn't running perfectly
-                        imagePath = `${API_URL}/data_images/${formData.image.name}`;
+                        console.error("Image upload failed:", uploadError);
+                        imagePath = `/data_images/${formData.image.name || 'dogcover.jpg'}`;
                     }
-                }
-
-                // Ensure image path is a full URL if it's local
-                if (imagePath && !imagePath.startsWith('http') && !imagePath.startsWith('data:')) {
-                    imagePath = `${API_URL}${imagePath}`;
                 }
 
                 const payload = {
@@ -98,11 +76,11 @@ const PetForm = ({ editMode = false }) => {
 
                 // Determine URL and Method based on editMode
                 if (editMode && id) {
-                    await axios.put(`${API_URL}/pets/${id}`, payload);
+                    await localApi.put(`/pets/${id}`, payload);
                     // toast.success("Pet Updated Successfully!"); // Removed for modal
                     setShowSuccessModal(true);
                 } else {
-                    await axios.post(`${API_URL}/pets`, payload);
+                    await localApi.post('/pets', payload);
                     setShowSuccessModal(true);
                 }
 

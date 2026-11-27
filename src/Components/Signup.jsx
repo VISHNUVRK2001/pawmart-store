@@ -1,8 +1,7 @@
 import React, { useState } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import { toast } from 'react-toastify';
-import axios from 'axios';
-import API_URL from '../apiConfig';
+import localApi from '../services/localApi';
 import './Login.css'; // Uses Login styles for consistency
 import coverImg from '../assets/images/pawmartcover.png';
 import logo from '../assets/images/logo.jpg';
@@ -54,22 +53,17 @@ const Signup = () => {
                 // Force lowercase for consistency
                 const userEmail = formData.email.trim().toLowerCase();
 
-                const checkUrl = `${API_URL}/users?email=${userEmail}`;
-                console.log("Checking User URL:", checkUrl); // DEBUG LOG
                 try {
-                    const checkRes = await axios.get(checkUrl);
+                    const checkRes = await localApi.get(`/users?email=${userEmail}`);
                     if (checkRes.data.length > 0) {
                         toast.error("User already exists");
                         return;
                     }
                 } catch (checkErr) {
                     console.error("User Check Failed:", checkErr);
-                    // Proceed anyway? Or fail? Let's log and maybe proceed or fail based on 404 vs 500
                     if (checkErr.response && checkErr.response.status === 404) {
-                        console.warn("User check endpoint not found (404). Proceeding with signup?");
-                        // If we proceed, we might create duplicate if backend doesn't check
+                        // User not found, safe to proceed
                     } else {
-                        // Network error or other
                         throw checkErr;
                     }
                 }
@@ -82,7 +76,7 @@ const Signup = () => {
                     role: formData.role
                 };
 
-                await axios.post(`${API_URL}/users`, userData);
+                await localApi.post('/users', userData);
                 toast.success("Signup Successful! Please Login.");
                 navigate('/login');
             } catch (err) {

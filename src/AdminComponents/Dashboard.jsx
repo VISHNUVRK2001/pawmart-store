@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import axios from 'axios';
-import API_URL from '../apiConfig';
+import localApi from '../services/localApi';
 import './Dashboard.css';
 
 const Dashboard = () => {
@@ -17,10 +16,10 @@ const Dashboard = () => {
             try {
                 // Fetch all data in parallel
                 const [usersRes, petsRes, ordersRes, reviewsRes] = await Promise.all([
-                    axios.get(`${API_URL}/users`),
-                    axios.get(`${API_URL}/pets`),
-                    axios.get(`${API_URL}/orders`),
-                    axios.get(`${API_URL}/reviews`)
+                    localApi.get('/users'),
+                    localApi.get('/pets'),
+                    localApi.get('/orders'),
+                    localApi.get('/reviews')
                 ]);
 
 

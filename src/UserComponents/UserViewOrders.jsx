@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react';
-import axios from 'axios';
-import API_URL from '../apiConfig';
 import { toast } from 'react-toastify';
+import localApi from '../services/localApi';
 import './UserViewOrders.css';
 
 const UserViewOrders = () => {
@@ -11,7 +10,7 @@ const UserViewOrders = () => {
         const fetchUserOrders = async () => {
             const userId = localStorage.getItem('userId') || '2';
             try {
-                const response = await axios.get(`${API_URL}/orders?userId=${userId}`);
+                const response = await localApi.get(`/orders?userId=${userId}`);
 
                 // Calculate total if missing (Backward Compatibility)
                 const ordersWithTotal = response.data.map(order => {
@@ -73,17 +72,17 @@ const UserViewOrders = () => {
                     const dogId = item.dog.id || item.dog;
                     if (!dogId) return;
 
-                    const petRes = await axios.get(`${API_URL}/pets/${dogId}`);
+                    const petRes = await localApi.get(`/pets/${dogId}`);
                     const currentStock = parseInt(petRes.data.stock) || 0;
                     const newStock = currentStock + (item.quantity || 1);
-                    await axios.patch(`${API_URL}/pets/${dogId}`, { stock: newStock });
+                    await localApi.patch(`/pets/${dogId}`, { stock: newStock });
                 } catch (err) {
                     console.error(`Failed to restore stock for pet ${item.dog}`, err);
                 }
             }));
 
             // Delete Order
-            await axios.delete(`${API_URL}/orders/${orderToCancel.id}`);
+            await localApi.delete(`/orders/${orderToCancel.id}`);
             toast.success("Order cancelled and stock restored!");
 
             // Update local state

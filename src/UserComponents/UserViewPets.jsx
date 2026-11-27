@@ -1,9 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useCart } from '../CartContext';
-import axios from 'axios';
-import API_URL from '../apiConfig';
 import { toast } from 'react-toastify';
+import localApi from '../services/localApi';
 import './UserViewPets.css';
 
 const PetCard = ({ pet, cart, addToCart, openReviews, index, startAnimation }) => {
@@ -104,7 +103,6 @@ const PetCard = ({ pet, cart, addToCart, openReviews, index, startAnimation }) =
 
 const UserViewPets = () => {
     const { cart, addToCart } = useCart();
-    const navigate = useNavigate();
     const [showReviewModal, setShowReviewModal] = useState(false);
     const [currentPet, setCurrentPet] = useState("");
     const [pets, setPets] = useState([]);
@@ -117,7 +115,7 @@ const UserViewPets = () => {
     useEffect(() => {
         const fetchPets = async () => {
             try {
-                const response = await axios.get(`${API_URL}/pets`);
+                const response = await localApi.get('/pets');
                 setPets(response.data);
                 // Trigger animation after load
                 setTimeout(() => setStartAnimation(true), 100);
@@ -134,7 +132,7 @@ const UserViewPets = () => {
         setCurrentPet(petName);
         setShowReviewModal(true);
         try {
-            const response = await axios.get(`${API_URL}/reviews?petId=${petId}`);
+            const response = await localApi.get(`/reviews?petId=${petId}`);
             setPetReviews(response.data);
         } catch (error) {
             console.error("Error fetching reviews:", error);

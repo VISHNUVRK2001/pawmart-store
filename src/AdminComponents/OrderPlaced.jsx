@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import axios from 'axios';
-import API_URL from '../apiConfig';
+import localApi from '../services/localApi';
 import './OrderPlaced.css';
 
 const OrderPlaced = () => {
@@ -16,8 +15,8 @@ const OrderPlaced = () => {
     const fetchData = async () => {
         try {
             const [ordersRes, usersRes] = await Promise.all([
-                axios.get(`${API_URL}/orders`),
-                axios.get(`${API_URL}/users`)
+                localApi.get('/orders'),
+                localApi.get('/users')
             ]);
 
             // Create User Map
@@ -37,7 +36,7 @@ const OrderPlaced = () => {
 
     const handleStatusUpdate = async (id, newStatus) => {
         try {
-            await axios.patch(`${API_URL}/orders/${id}`, { orderStatus: newStatus });
+            await localApi.patch(`/orders/${id}`, { orderStatus: newStatus });
             setOrders(orders.map(order =>
                 order.id === id ? { ...order, orderStatus: newStatus } : order
             ));
