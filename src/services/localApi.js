@@ -43,6 +43,28 @@ export const initStorage = () => {
                 updated = true;
             }
         }
+
+        // Guarantee essential seed users exist even if a previous stale pawmart_db exists
+        if (Array.isArray(db.users)) {
+            for (const seedUser of initialData.users) {
+                const exists = db.users.some(
+                    (u) =>
+                        (u.email && u.email.toLowerCase() === seedUser.email.toLowerCase()) ||
+                        (u.userName && u.userName.toLowerCase() === seedUser.userName.toLowerCase())
+                );
+                if (!exists) {
+                    db.users.push(seedUser);
+                    updated = true;
+                }
+            }
+        }
+
+        // Guarantee pets exist
+        if (Array.isArray(db.pets) && db.pets.length === 0 && initialData.pets.length > 0) {
+            db.pets = initialData.pets;
+            updated = true;
+        }
+
         if (updated) {
             saveDb(db);
         }

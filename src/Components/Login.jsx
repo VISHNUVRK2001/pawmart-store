@@ -15,7 +15,7 @@ const Login = () => {
 
     const validate = () => {
         let tempErrors = {};
-        if (!email.trim()) tempErrors.email = "Email is required";
+        if (!email.trim()) tempErrors.email = "Email or Username is required";
         if (!password.trim()) tempErrors.password = "Password is required";
         setErrors(tempErrors);
         return Object.keys(tempErrors).length === 0;
@@ -28,10 +28,15 @@ const Login = () => {
                 // Fetch ALL users
                 const response = await localApi.get('/users');
                 const allUsers = response.data;
+                const inputIdentifier = email.trim().toLowerCase();
 
-                // Manual match in JavaScript (Case insensitive email, strict password)
+                // Support login by either email or userName (case-insensitive) and strict password
                 const user = allUsers.find(u =>
-                    u.email.toLowerCase() === email.trim().toLowerCase() &&
+                    (
+                        (u.email && u.email.toLowerCase() === inputIdentifier) ||
+                        (u.userName && u.userName.toLowerCase() === inputIdentifier) ||
+                        (u.username && u.username.toLowerCase() === inputIdentifier)
+                    ) &&
                     u.password === password.trim()
                 );
 
@@ -78,7 +83,7 @@ const Login = () => {
                             <div className="input-group">
                                 <input
                                     type="text"
-                                    placeholder="Email"
+                                    placeholder="Email or Username"
                                     value={email}
                                     onChange={e => {
                                         setEmail(e.target.value);
